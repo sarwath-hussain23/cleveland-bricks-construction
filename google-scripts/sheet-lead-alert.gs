@@ -1,7 +1,7 @@
 /* Cleveland Bricks: lead alert. Lives in the Sheet "Cleveland Bricks - Website Leads" (Extensions > Apps Script).
    The Google Form answers land in this Sheet; the form-submit trigger runs onLeadSubmit.
    DO NOT RUN setup(): it was the one-time creator of the Form and would make a duplicate Form. Kept for reference only. */
-const NOTIFY = 'test-recipient@example.com'; // TEST address. Go-live: abraham@clevelandbricks.com (or a leads@ alias)
+const NOTIFY = 'test-recipient@example.com'; // TEST address. Go-live: the Cleveland Bricks lead address (or a shared leads@ alias)
 const FIELDS = ['Full name', 'Phone', 'Email', 'Type of work', 'Address', 'Details'];
 
 function setup() {

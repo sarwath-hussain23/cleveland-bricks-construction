@@ -12,7 +12,7 @@ Public visitors are not signed in. Nothing is read back to them. Data stored: na
 ## 2. Where things are today
 | Item | Account today | Final home (decision A) |
 |---|---|---|
-| Sheet "Cleveland Bricks - Website Leads" + Form + alert script | `sarwath.hussain@rebiz.com` | final account |
+| Sheet "Cleveland Bricks - Website Leads" + Form + alert script | the Rebiz account (temporary) | final account |
 | Photo uploader (web app) + Drive folder "Cleveland Bricks - Website Photos" | a test Google account (TEST ONLY) | same final account |
 | Alert recipient `NOTIFY` | a test address | decision C |
 Code is in `google-scripts/` (`sheet-lead-alert.gs`, `photo-uploader.gs`).
@@ -22,7 +22,7 @@ Code is in `google-scripts/` (`sheet-lead-alert.gs`, `photo-uploader.gs`).
 |---|---|---|
 | A | Which account owns everything | A dedicated company account (for example a Cleveland Bricks or Rebiz shared account), not one employee. If that person leaves or is suspended, the trigger and the uploader stop. |
 | B | Allow external sharing and "Anyone" web apps for that account/org unit | Needed. Today Rebiz offers only "Only myself" and "Within Rebiz" for web apps, so the uploader cannot run there. |
-| C | Who gets the alert | `abraham@clevelandbricks.com`, optionally also a shared `leads@` alias |
+| C | Who gets the alert | the Cleveland Bricks lead address, optionally also a shared `leads@` alias |
 | D | How long to keep leads and photos | Owner decides, for example delete photos after 12 months (personal data) |
 
 ## 4. Admin tasks
@@ -34,7 +34,7 @@ Console paths are from memory and unverified, menus change.
 5. In the Sheet: Extensions > Apps Script. New owner runs `installTrigger()` once and authorizes (triggers do not move with ownership). **Never run `setup()`.**
 6. Set `NOTIFY` to the decision-C address.
 7. **Redeploy the uploader** in the final account: new Apps Script project, paste `photo-uploader.gs`, run `authorize()`, then Deploy > New deployment > Web app > Execute as **Me**, Who has access **Anyone**. Send the `/exec` URL to the website owner (needed in `index.html`).
-8. Share the Sheet and the photo folder with `abraham@clevelandbricks.com` (view or edit, decision of owner).
+8. Share the Sheet and the photo folder with the Cleveland Bricks contact (view or edit, decision of owner).
 9. Optional: Gmail label and filter "CBC Leads" for subject "CBC Lead" in the recipient mailbox.
 
 ## 5. Test after setup
